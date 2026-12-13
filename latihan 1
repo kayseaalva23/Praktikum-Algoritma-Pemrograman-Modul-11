@@ -1,0 +1,29 @@
+#Kaysea Alva Hidayat
+#065002600036
+#Praktikum Algoritma Pemrograman Modul 11
+
+class Mahasiswa:
+    total_mahasiswa = 0
+
+    def __init__(self, nama, nim, angkatan):
+        self.nama = nama
+        self.nim = nim
+        self.angkatan = angkatan
+
+        Mahasiswa.total_mahasiswa += 1
+
+    def tampilkan_biodata(self):
+        print("Nama:", self.nama)
+        print("Nim:", self.nim)
+        print("Angkatan:", self.angkatan)
+
+
+nama = input("Masukkan Namamu: ")
+nim = input("Masukkan NIM kamu: ")
+angkatan = input("Masukkan Tahun Angkatanmu: ")
+
+mhs = Mahasiswa(nama, nim, angkatan)
+
+mhs.tampilkan_biodata()
+
+print("\nTotal Mahasiswa", Mahasiswa.total_mahasiswa)
